@@ -1,0 +1,10 @@
+---
+import { documents } from "../data/documents";
+import Card from "./Card.astro";
+---
+<section id="documents" class="section">
+  <h2 class="section-title">开源贡献</h2>
+  <div class="grid">
+    {documents.map((d) => <Card item={d} />)}
+  </div>
+</section>
